@@ -1,0 +1,454 @@
+:root {
+  --navy: #20394d;
+  --deep: #172c3d;
+  --cyan: #19d9e8;
+  --ink: #152b3b;
+  --muted: #647684;
+  --light: #f2f7f9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER */
+
+.header {
+  min-height: 78px;
+  padding: 10px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--deep);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--cyan);
+}
+
+.brand strong {
+  color: var(--cyan);
+}
+
+.header nav {
+  display: flex;
+  gap: 28px;
+}
+
+.header nav a {
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: var(--cyan);
+}
+
+#menuToggle {
+  display: none;
+}
+
+/* HERO SECTION */
+
+.hero {
+  background: var(--navy);
+  color: white;
+  min-height: 590px;
+  padding: 70px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.eyebrow {
+  color: #079eaf;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  margin-bottom: 14px;
+}
+
+.hero .eyebrow {
+  color: var(--cyan);
+}
+
+.hero h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(3rem, 6vw, 5.3rem);
+  line-height: 1.05;
+  margin-bottom: 20px;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--cyan);
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 570px;
+  color: #d6e3e9;
+  font-size: 1.08rem;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  background: var(--cyan);
+  color: var(--deep);
+  padding: 13px 22px;
+  border-radius: 7px;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 85px 8%;
+}
+
+.section h2,
+.workshop h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.section-description {
+  max-width: 790px;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.card {
+  padding: 28px;
+  border: 1px solid #dfe8ec;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(20, 48, 65, 0.05);
+}
+
+.card > span {
+  color: #079eaf;
+  font-weight: 800;
+}
+
+.card h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.2rem;
+  margin: 15px 0 10px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+/* COMPETITION */
+
+.competition {
+  background: var(--light);
+}
+
+.competition-card {
+  border-top: 4px solid var(--cyan);
+}
+
+/* EVENT INFORMATION */
+
+.event-info {
+  background: var(--deep);
+  color: white;
+  padding: 38px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.event-info div {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-info small {
+  color: var(--cyan);
+  font-weight: 800;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+}
+
+.event-info h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.4rem;
+  margin: 7px 0;
+}
+
+.event-info p {
+  color: #cbd9df;
+  font-size: 0.9rem;
+}
+
+/* PRIZES */
+
+.prize-card {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.prize-card small {
+  color: var(--cyan);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.prize-card h3 {
+  font-size: 2rem;
+  margin-top: 15px;
+}
+
+/* WORKSHOP */
+
+.workshop {
+  padding: 65px 8%;
+  background: #e9f8fa;
+  display: grid;
+  grid-template-columns: 1.5fr 0.5fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.workshop p:last-child {
+  color: var(--muted);
+  max-width: 700px;
+}
+
+.workshop-logo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+}
+
+.workshop-logo span {
+  color: #079eaf;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact .section-description {
+  margin: auto;
+}
+
+.contact-box {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 25px;
+  border: 1px solid #dfe8ec;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+.contact-box div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-box small {
+  color: #079eaf;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: var(--deep);
+  color: #d7e4e9;
+}
+
+footer h3 {
+  color: var(--cyan);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.4rem;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer small {
+  color: #aebfc8;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    margin: auto;
+  }
+
+  .hero-image img {
+    width: 85%;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .event-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 620px) {
+  .header {
+    min-height: 68px;
+  }
+
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
+
+  #menuToggle {
+    display: block;
+    background: transparent;
+    color: white;
+    border: 1px solid #6d8493;
+    border-radius: 7px;
+    padding: 7px 12px;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+
+  .header nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--deep);
+    padding: 22px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .header nav.open {
+    display: flex;
+  }
+
+  .section {
+    padding: 65px 22px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .event-info {
+    grid-template-columns: 1fr 1fr;
+    padding: 30px 22px;
+  }
+
+  .workshop {
+    grid-template-columns: 1fr;
+  }
+
+  .workshop-logo {
+    text-align: left;
+  }
+
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+}
